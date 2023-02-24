@@ -18,7 +18,7 @@ From your project folder, run the following command:
 **WARNING**: This will also update the docker-compose.yml docker image of GeoServer. No worries, the GeoServer catalog will be preserved and automatically updated. Just make sure you are using the default image and not a custom one.
 
 The last change is to add an option to the GeoServer `JAVA_OPTS`.
-You will need to change the `.env` file by adding the option `-Dgwc.context.suffix=gwc` to the `GEOSERVER_JAVA_OPTS` variable
+You will need to change the `.env` file by adding the option `-Dgwc.context.suffix=gwc` to the `GEOSERVER_JAVA_OPTS` variable:
 
 `GEOSERVER_JAVA_OPTS=-Djava.awt.headless=true -Xms2G -Xmx4G -Dgwc.context.suffix=gwc -XX:+UnlockDiagnosticVMOptions -XX:+LogVMOutput -XX:LogFile=/var/log/jvm.log -XX:PerfDataSamplingInterval=500 -XX:SoftRefLRUPolicyMSPerMB=36000 -XX:-UseGCOverheadLimit -XX:+UseConcMarkSweepGC -XX:ParallelGCThreads=4 -Dfile.encoding=UTF8 -Djavax.servlet.request.encoding=UTF-8 -Djavax.servlet.response.encoding=UTF-8 -Duser.timezone=GMT -Dorg.geotools.shapefile.datetime=false -DGEOSERVER_CSRF_DISABLED=true -DPRINT_BASE_URL={geoserver_ui}/geoserver/pdf -DALLOW_ENV_PARAMETRIZATION=true -Xbootclasspath/a:/usr/local/tomcat/webapps/geoserver/WEB-INF/lib/marlin-0.9.3-Unsafe.jar -Dsun.java2d.renderer=org.marlin.pisces.MarlinRenderingEngine`
 
