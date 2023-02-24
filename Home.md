@@ -1,3 +1,3 @@
 Welcome to the geonode-project wiki!
 
-[[Upgrades]]
+[[Upgrade-a-GeoNode-4-project-to-4.0.x]]
