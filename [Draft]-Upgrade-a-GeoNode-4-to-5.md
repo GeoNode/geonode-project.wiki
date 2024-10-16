@@ -1,0 +1,1 @@
+- if is a geonode-project remove the depencency with the geonode-importer
